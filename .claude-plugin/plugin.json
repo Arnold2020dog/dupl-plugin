@@ -1,0 +1,12 @@
+{
+  "name": "dupl",
+  "description": "Detect duplicate projects across your engineering org before a single line of code is written. Checks every new Claude Code session against your org's project registry.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dupl",
+    "email": "hello@dupl.io"
+  },
+  "homepage": "https://dupl.io",
+  "license": "MIT",
+  "keywords": ["deduplication", "projects", "engineering", "productivity"]
+}
